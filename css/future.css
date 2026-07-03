@@ -1,0 +1,54 @@
+.page-future {
+  min-height: 100vh;
+}
+
+.future-shell {
+  display: grid;
+  width: min(100% - 2rem, 920px);
+  min-height: 100vh;
+  align-content: center;
+  gap: 2rem;
+  margin-inline: auto;
+  padding: 5rem 0;
+}
+
+.future-hero h1 {
+  margin-bottom: 0;
+  font-size: clamp(2.25rem, 7vw, 5.4rem);
+}
+
+.final-message {
+  padding: clamp(1.4rem, 5vw, 3rem);
+}
+
+.final-message p {
+  font-size: clamp(1rem, 2vw, 1.14rem);
+}
+
+blockquote {
+  margin: 2rem 0;
+  border-left: 2px solid var(--love);
+  padding-left: 1.2rem;
+  color: var(--text);
+  font-family: var(--display);
+  font-size: clamp(1.5rem, 4vw, 2.4rem);
+  line-height: 1.25;
+}
+
+.hidden-note {
+  max-height: 0;
+  margin: 0;
+  opacity: 0;
+  overflow: hidden;
+  transition: opacity 700ms ease, max-height 700ms ease, margin 700ms ease;
+}
+
+.hidden-note.is-visible {
+  max-height: 8rem;
+  margin-top: 1.4rem;
+  opacity: 1;
+}
+
+.confetti-canvas {
+  z-index: 20;
+}

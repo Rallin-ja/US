@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A cinematic apology letter told through memories, lessons, and promises.">
+  <title>My Heart</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@600;700&family=Poppins:wght@300;400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/animations.css">
+  <link rel="stylesheet" href="css/apology.css">
+</head>
+<body class="page page-apology">
+  <canvas class="particles particles-soft" id="particles" aria-hidden="true"></canvas>
+  <div class="heart-layer" id="heartLayer" aria-hidden="true"></div>
+
+  <header class="site-header">
+    <a href="index.html" class="brand" aria-label="Return to private entrance">For You</a>
+    <nav aria-label="Story sections">
+      <a href="#apology">Apology</a>
+      <a href="#memories">Memories</a>
+      <a href="#promises">Promises</a>
+    </nav>
+  </header>
+
+  <main class="page-transition">
+    <section class="story-hero section-pad reveal" aria-labelledby="heart-title">
+      <div class="hero-content">
+        <p class="eyebrow">My heart, still yours to hear</p>
+        <h1 id="heart-title">I love you Papa ❣️ enough to be honest about where I failed.</h1>
+        <p>
+          This is not a perfect speech. It is a love letter with an apology at its center, written slowly and meant only for you.
+        </p>
+      </div>
+    </section>
+
+    <section class="section-pad letter-section reveal" id="apology" aria-labelledby="apology-title">
+      <div class="section-heading">
+        <p class="eyebrow">My apology</p>
+        <h2 id="apology-title">The words my love should have protected.</h2>
+      </div>
+      <article class="letter-card glass-card">
+        <p id="typewriter" class="typewriter" aria-live="polite"></p>
+      </article>
+    </section>
+
+    <section class="section-pad reveal" aria-labelledby="learned-title">
+      <div class="section-heading">
+        <p class="eyebrow">What I learned</p>
+        <h2 id="learned-title">Love asks for presence, not pride.</h2>
+      </div>
+      <div class="lesson-grid">
+        <article class="story-card">
+          <span>01</span>
+          <h3>Listening is love in motion.</h3>
+          <p>I learned that hearing you is not enough. I need to listen without preparing my defense.</p>
+        </article>
+        <article class="story-card">
+          <span>02</span>
+          <h3>Small moments carry weight.</h3>
+          <p>The little things I dismissed were not little to you. They were places where care should have shown up.</p>
+        </article>
+        <article class="story-card">
+          <span>03</span>
+          <h3>Accountability must be visible.</h3>
+          <p>Sorry should become behavior. I want my changes to be steady enough that you can feel them.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="section-pad reveal" id="memories" aria-labelledby="memories-title">
+      <div class="section-heading">
+        <p class="eyebrow">Beautiful memories</p>
+        <h2 id="memories-title">The parts of us my heart keeps returning to.</h2>
+      </div>
+      <div class="gallery-grid" id="gallery">
+        <button class="gallery-item" type="button" aria-label="Open memory image one">
+          <img loading="lazy" src="assets/images/file_0000000033a461f780b4afb26e2362e8.png" alt="Warm sunset over a quiet landscape">
+        </button>
+        <button class="gallery-item" type="button" aria-label="Open memory image two">
+          <img loading="lazy" src="assets/images/IMG_20240430_212659.jpg" alt="Soft morning light on an empty road">
+        </button>
+        <button class="gallery-item" type="button" aria-label="Open memory image three">
+          <img loading="lazy" src="assets/images/IMG_20230928_104655.jpg" alt="Two hands holding in soft light">
+        </button>
+        <button class="gallery-item" type="button" aria-label="Open memory image four">
+          <img loading="lazy" src="assets/images/IMG_20230928_205603_756.webp" alt="Calm ocean at sunset">
+        </button>
+      </div>
+    </section>
+
+    <section class="section-pad reveal" aria-labelledby="love-title">
+      <div class="section-heading">
+        <p class="eyebrow">Things I love about you</p>
+        <h2 id="love-title">The details that made me fall, and stay.</h2>
+      </div>
+      <div class="love-grid stagger-group">
+        <article class="love-card reveal-item"><h3>Your kindness</h3><p>The way you make ordinary rooms feel gentler.</p></article>
+        <article class="love-card reveal-item"><h3>You make me smile</h3><p>You have a way of making even heavy days feel lighter.</p></article>
+        <article class="love-card reveal-item"><h3>Your strength</h3><p>You carry so much, and still you keep your heart open.</p></article>
+      </div>
+    </section>
+
+    <section class="section-pad reveal" id="promises" aria-labelledby="promises-title">
+      <div class="section-heading">
+        <p class="eyebrow">My promises</p>
+        <h2 id="promises-title">What I want to practice, not just say.</h2>
+      </div>
+      <div class="timeline">
+        <article class="timeline-item reveal-item">
+          <span></span>
+          <h3>I will pause before reacting.</h3>
+          <p>Your feelings deserve space before my explanations.</p>
+        </article>
+        <article class="timeline-item reveal-item">
+          <span></span>
+          <h3>I will communicate clearly.</h3>
+          <p>No silence used as distance. No guessing games. More honesty, earlier.</p>
+        </article>
+        <article class="timeline-item reveal-item">
+          <span></span>
+          <h3>I will keep choosing repair.</h3>
+          <p>When I make mistakes, I will come back with humility and action.</p>
+        </article>
+      </div>
+    </section>
+
+    <section class="final-cta section-pad reveal">
+      <a class="btn btn-primary ripple" href="future.html">One Last Thing</a>
+    </section>
+  </main>
+
+  <div class="modal" id="imageModal" aria-hidden="true" role="dialog" aria-label="Memory image preview">
+    <button class="modal-close" type="button" aria-label="Close image preview">&times;</button>
+    <img src="" alt="">
+  </div>
+
+  <script src="js/apology.js"></script>
+</body>
+</html>

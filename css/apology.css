@@ -1,0 +1,219 @@
+.story-hero {
+  display: grid;
+  min-height: 76vh;
+  align-items: center;
+}
+
+.hero-content {
+  max-width: 890px;
+}
+
+.hero-content p:last-child {
+  max-width: 620px;
+  font-size: clamp(1rem, 2vw, 1.22rem);
+}
+
+.letter-card {
+  min-height: 23rem;
+  padding: clamp(1.4rem, 5vw, 3rem);
+}
+
+.typewriter {
+  min-height: 15rem;
+  color: #e5e7eb;
+  font-size: clamp(1rem, 2vw, 1.18rem);
+  white-space: pre-wrap;
+}
+
+.typewriter::after {
+  content: "";
+  display: inline-block;
+  width: 2px;
+  height: 1.1em;
+  margin-left: 4px;
+  background: var(--love);
+  vertical-align: -0.14em;
+}
+
+.typewriter.is-done::after {
+  opacity: 0;
+}
+
+.lesson-grid,
+.love-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 1rem;
+}
+
+.story-card,
+.love-card {
+  min-height: 15rem;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  padding: 1.35rem;
+  background: var(--card);
+  transition: transform 260ms ease, background 260ms ease, border-color 260ms ease;
+}
+
+.story-card:hover,
+.love-card:hover {
+  transform: translateY(-6px);
+  border-color: rgba(251, 113, 133, 0.34);
+  background: rgba(255, 255, 255, 0.11);
+}
+
+.story-card span {
+  display: inline-flex;
+  margin-bottom: 2.5rem;
+  color: var(--love);
+  font-weight: 600;
+}
+
+.gallery-grid {
+  display: grid;
+  grid-template-columns: 1.1fr 0.9fr;
+  gap: 1rem;
+}
+
+.gallery-item {
+  min-height: 19rem;
+  border: 0;
+  border-radius: var(--radius);
+  padding: 0;
+  background: rgba(255, 255, 255, 0.06);
+  cursor: zoom-in;
+  overflow: hidden;
+}
+
+.gallery-item:nth-child(3) {
+  grid-row: span 2;
+}
+
+.gallery-item img {
+  height: 100%;
+  object-fit: cover;
+  transition: transform 650ms ease, filter 650ms ease;
+}
+
+.gallery-item:hover img {
+  transform: scale(1.05);
+  filter: saturate(1.08);
+}
+
+.love-grid {
+  grid-template-columns: repeat(4, 1fr);
+}
+
+.love-card {
+  min-height: 12rem;
+}
+
+.timeline {
+  position: relative;
+  display: grid;
+  gap: 1.5rem;
+  max-width: 780px;
+  padding-left: 1.6rem;
+}
+
+.timeline::before {
+  content: "";
+  position: absolute;
+  top: 0.5rem;
+  bottom: 0.5rem;
+  left: 0.33rem;
+  width: 1px;
+  background: linear-gradient(var(--love), var(--accent), rgba(255, 255, 255, 0.08));
+}
+
+.timeline-item {
+  position: relative;
+  padding: 0.15rem 0 0.65rem 1rem;
+}
+
+.timeline-item span {
+  position: absolute;
+  top: 0.35rem;
+  left: -1.48rem;
+  width: 0.7rem;
+  height: 0.7rem;
+  border-radius: 999px;
+  background: var(--love);
+  box-shadow: 0 0 0 8px var(--accent-soft);
+}
+
+.final-cta {
+  text-align: center;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  z-index: 30;
+  display: grid;
+  place-items: center;
+  padding: 1rem;
+  background: rgba(3, 7, 18, 0.86);
+  opacity: 0;
+  pointer-events: none;
+  transition: opacity 240ms ease;
+}
+
+.modal.is-open {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+.modal img {
+  width: min(100%, 980px);
+  max-height: 84vh;
+  border-radius: var(--radius);
+  object-fit: contain;
+  box-shadow: var(--shadow);
+  transform: scale(0.96);
+  transition: transform 240ms ease;
+}
+
+.modal.is-open img {
+  transform: scale(1);
+}
+
+.modal-close {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  width: 2.75rem;
+  height: 2.75rem;
+  border: 1px solid var(--card-border);
+  border-radius: var(--radius);
+  color: var(--text);
+  background: rgba(255, 255, 255, 0.08);
+  cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .lesson-grid,
+  .love-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .gallery-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item:nth-child(3) {
+    grid-row: auto;
+  }
+}
+
+@media (max-width: 620px) {
+  .lesson-grid,
+  .love-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .gallery-item {
+    min-height: 15rem;
+  }
+}
